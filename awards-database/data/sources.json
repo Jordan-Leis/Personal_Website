@@ -90,7 +90,7 @@
       }
     },
     "disclaimer": "Unofficial mirror of the Mount Royal University award listings. Not affiliated with or endorsed by Mount Royal University.",
-    "award_count": 788,
+    "award_count": 826,
     "shard_path": "sources/mtroyal.json"
   },
   "nait": {
@@ -117,7 +117,7 @@
       }
     },
     "disclaimer": "Unofficial mirror of the NAIT award listings. Not affiliated with or endorsed by NAIT.",
-    "award_count": 999,
+    "award_count": 987,
     "shard_path": "sources/nait.json"
   },
   "norquest": {
@@ -144,7 +144,7 @@
       }
     },
     "disclaimer": "Unofficial mirror of the NorQuest College award listings. Not affiliated with or endorsed by NorQuest College.",
-    "award_count": 109,
+    "award_count": 115,
     "shard_path": "sources/norquest.json"
   },
   "scholarab": {
@@ -219,7 +219,7 @@
       }
     },
     "disclaimer": "Unofficial mirror of the University of Lethbridge award listings. Not affiliated with or endorsed by University of Lethbridge.",
-    "award_count": 696,
+    "award_count": 719,
     "shard_path": "sources/uleth.json"
   },
   "umanitoba": {
@@ -257,7 +257,7 @@
       }
     },
     "disclaimer": "Unofficial mirror of the University of Alberta award listings. Not affiliated with or endorsed by the University of Alberta.",
-    "award_count": 2428,
+    "award_count": 2381,
     "shard_path": "sources/uofa.json"
   },
   "uoft": {
@@ -305,7 +305,7 @@
       }
     },
     "disclaimer": "Unofficial mirror of the University of Waterloo Awards Directory. Not affiliated with or endorsed by the University of Waterloo, and not an official API. Verify anything time-sensitive against https://uwaterloo.ca/awards-directory/.",
-    "award_count": 1533
+    "award_count": 1541
   },
   "western": {
     "id": "western",
@@ -324,7 +324,7 @@
       }
     },
     "disclaimer": "Unofficial mirror of the Western University award listings. Not affiliated with or endorsed by Western University.",
-    "award_count": 2021,
+    "award_count": 2054,
     "shard_path": "sources/western.json"
   }
 }

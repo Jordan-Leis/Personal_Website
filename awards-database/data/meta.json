@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-09-28T19:17:22+00:00",
-  "last_updated": "2026-09-28",
-  "total_awards": 8675,
-  "scraped_awards": 8675,
+  "generated_at_utc": "2027-01-01T16:14:01+00:00",
+  "last_updated": "2027-01-01",
+  "total_awards": 8724,
+  "scraped_awards": 8724,
   "scrape_error_count": 0,
   "sources": {
     "alberta-student-aid": {
@@ -18,44 +18,44 @@
       "source_url": "https://www.electrofed.com/about/efc-scholarship-program/"
     },
     "mtroyal": {
-      "total": 788,
-      "scraped": 788,
+      "total": 826,
+      "scraped": 826,
       "errors": 0,
       "source_url": "https://mtroyal.academicworks.ca/opportunities"
     },
     "nait": {
-      "total": 999,
-      "scraped": 999,
+      "total": 987,
+      "scraped": 987,
       "errors": 0,
       "source_url": "https://nait.academicworks.ca/opportunities"
     },
     "norquest": {
-      "total": 109,
-      "scraped": 109,
+      "total": 115,
+      "scraped": 115,
       "errors": 0,
       "source_url": "https://norquest.academicworks.ca/opportunities"
     },
     "uleth": {
-      "total": 696,
-      "scraped": 696,
+      "total": 719,
+      "scraped": 719,
       "errors": 0,
       "source_url": "https://uleth.academicworks.ca/opportunities"
     },
     "uofa": {
-      "total": 2428,
-      "scraped": 2428,
+      "total": 2381,
+      "scraped": 2381,
       "errors": 0,
       "source_url": "https://alberta.academicworks.ca/opportunities"
     },
     "uw": {
-      "total": 1533,
-      "scraped": 1533,
+      "total": 1541,
+      "scraped": 1541,
       "errors": 0,
       "source_url": "https://uwaterloo.ca/awards-directory/"
     },
     "western": {
-      "total": 2021,
-      "scraped": 2021,
+      "total": 2054,
+      "scraped": 2054,
       "errors": 0,
       "source_url": "https://studentservices.uwo.ca/secure/Awards/awardMain.cfm"
     }
